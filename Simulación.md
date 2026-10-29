@@ -20,22 +20,6 @@
 
 <img width="1098" height="638" alt="Captura de pantalla 2026-10-28 a la(s) 8 34 04 p m" src="https://github.com/user-attachments/assets/04c4dc1c-69cd-4f8e-a5b9-3bdfa75eb8bf" />
 
-## **Headmap**
-
-### Waiting Times
-
-<img width="1495" height="520" alt="Captura de pantalla 2026-10-28 a la(s) 8 35 29 p m" src="https://github.com/user-attachments/assets/f7888459-c46f-4ae1-a5c0-8becbea8a0f9" />
-
-### Counts
-
-<img width="1497" height="509" alt="Captura de pantalla 2026-10-28 a la(s) 8 36 08 p m" src="https://github.com/user-attachments/assets/6f1cfcae-a2f9-4f5b-a99d-e87467e6ff3c" />
-
-### Cost
-
-<img width="1491" height="496" alt="Captura de pantalla 2026-10-28 a la(s) 8 36 37 p m" src="https://github.com/user-attachments/assets/a78b7294-d8d0-4f36-92c0-c11937404146" />
-
-### Durations
-
 <img width="1502" height="487" alt="Captura de pantalla 2026-10-28 a la(s) 8 37 06 p m" src="https://github.com/user-attachments/assets/dc5840c8-e197-4f12-b4bf-c8430d01c84b" />
 
 
